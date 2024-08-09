@@ -16,7 +16,7 @@ feature/nombre_de_la_funcionalidad: Por ejemplo, feature/nueva-interfaz
 release/version: Por ejemplo, release/1.0.0
 hotfix/numero_de_ticket: Por ejemplo, hotfix/123
 
-## Flujo de trabajo típico
+## Flujo de trabajo típico
 
 * Crear una nueva rama feature: Para comenzar a trabajar en una nueva funcionalidad, se crea una rama feature a partir de develop.
 Desarrollar la funcionalidad: Se realizan los cambios necesarios en la rama feature.
