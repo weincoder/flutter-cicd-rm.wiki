@@ -17,6 +17,7 @@ release/version: Por ejemplo, release/1.0.0
 hotfix/numero_de_ticket: Por ejemplo, hotfix/123
 
 ## Flujo de trabajo típico
+
 * Crear una nueva rama feature: Para comenzar a trabajar en una nueva funcionalidad, se crea una rama feature a partir de develop.
 Desarrollar la funcionalidad: Se realizan los cambios necesarios en la rama feature.
 Fusionar en develop: Una vez que la funcionalidad está completa, se fusiona la rama feature en develop.
