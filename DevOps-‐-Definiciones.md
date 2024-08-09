@@ -7,7 +7,7 @@ Git Flow es una metodología de control de versiones que proporciona un marco es
 * main (o master): Representa la versión estable y liberada del producto. Solo se deben fusionar aquí los cambios provenientes de la rama release.
 * develop: Es la rama principal de desarrollo, donde se integran todas las nuevas funcionalidades.
 
-# Ramas de soporte
+## Ramas de soporte
 * feature: Se crean a partir de develop para desarrollar nuevas funcionalidades. Una vez completadas, se fusionan de vuelta a develop.
 * release: Se crean a partir de develop para preparar una nueva versión. Una vez que se completa la versión, se fusiona en main y develop, y se crea una etiqueta (tag) para marcar la versión.
 * hotfix: Se crean a partir de main para corregir errores críticos en la versión ya liberada. Una vez corregidos, se fusionan en main y develop.
